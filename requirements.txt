@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+streamlit
+xgboost
+scikit-learn
+numpy
+pandas
+matplotlib
+cartopy
+requests
